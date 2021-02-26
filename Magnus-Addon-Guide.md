@@ -1,4 +1,3 @@
-# Magnus Addon Guide
 Magnus is a highly moddable game that allows you to script your own addons and tries to provide a safe, secure environment for those addons.
 
 ### Disclaimer
